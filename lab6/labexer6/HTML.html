@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Rock, Paper, Scissors</title>
+    <!-- Link to external CSS stylesheet -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Header Section -->
+    <header>
+        <h1>Rock, Paper, Scissors</h1>
+        <p>Enter your name, click Start Game, then choose Rock, Paper or Scissors.</p>
+    </header>
+
+    <!-- Player Section -->
+    <section class="card">
+        <label for="playerName">Your name:</label>
+        <input type="text" id="playerName" placeholder="Enter name">
+        <button onclick="startGame()">Start Game</button>
+        <p id="welcomeMsg"></p>
+    </section>
+
+    <!-- Game Play Section -->
+    <section class="card">
+        <div class="choices">
+            <button onclick="playRound('rock')">Rock</button>
+            <button onclick="playRound('paper')">Paper</button>
+            <button onclick="playRound('scissors')">Scissors</button>
+        </div>
+
+        <div class="arena">
+            <div class="fighter">
+                <h3>You</h3>
+                <img id="playerImg" src="rock.jpg" alt="Player Choice">
+            </div>
+            <div class="vs">VS</div>
+            <div class="fighter">
+                <h3>Computer</h3>
+                <img id="computerImg" src="paper.jpg" alt="Computer Choice">
+            </div>
+        </div>
+    </section>
+
+    <!-- Result and Scoreboard Section -->
+    <section class="card">
+        <p id="result"></p>
+        <div class="scoreboard">
+            <span>Wins: <strong id="wins">0</strong></span>
+            <span>Losses: <strong id="losses">0</strong></span>
+            <span>Draws: <strong id="draws">0</strong></span>
+        </div>
+    </section>
+
+    <!-- History and Controls Section -->
+    <section class="card">
+        <h2>History</h2>
+        <table id="history">
+            <thead>
+                <tr>
+                    <th>Round</th>
+                    <th>You</th>
+                    <th>Computer</th>
+                    <th>Result</th>
+                </tr>
+            </thead>
+            <tbody id="historyBody">
+                <!-- Rows will be added dynamically via JavaScript -->
+            </tbody>
+        </table>
+
+        <div class="controls">
+            <button onclick="showSummary()">Show Summary</button>
+            <button onclick="resetGame()">Reset</button>
+        </div>
+        <p id="summary"></p>
+    </section>
+
+    <!-- Footer Section -->
+    <footer>
+        <p id="startTime"></p>
+        <p>&copy; 2026 Computer Science Club</p>
+    </footer>
+
+    <!-- Link to external JavaScript file -->
+    <script src="game.js"></script>
+</body>
+</html>
