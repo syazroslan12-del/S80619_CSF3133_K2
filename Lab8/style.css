@@ -1,0 +1,36 @@
+/* Custom Branding Colors untuk FutureTech Solutions */
+:root {
+    --brand-primary: #0d47a1;   /* Biru Gelap Korporat */
+    --brand-secondary: #00acc1; /* Biru Muda Teknologi */
+}
+
+.navbar-custom {
+    background-color: var(--brand-primary);
+}
+
+.hero-section {
+    background: linear-gradient(135deg, var(--brand-primary), var(--brand-secondary));
+    color: white;
+    padding: 100px 0;
+}
+
+.page-header {
+    background-color: var(--brand-primary);
+    color: white;
+    padding: 50px 0;
+}
+
+.btn-brand {
+    background-color: var(--brand-secondary);
+    color: white;
+    border: none;
+}
+
+.btn-brand:hover {
+    background-color: #00838f;
+    color: white;
+}
+
+.section-padding {
+    padding: 60px 0;
+}
