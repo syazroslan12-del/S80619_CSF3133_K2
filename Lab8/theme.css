@@ -1,0 +1,145 @@
+/* Theme Variables */
+:root {
+  --brand: #0E7490;
+  --bs-primary: #0E7490;
+  --bs-primary-rgb: 14, 116, 144;
+  --brand-dark: #0B3C49;
+  --brand-sand: #FDF6E7;
+  --brand-accent: #F2B544;
+  --bs-body-color: #22333B;
+  --bs-body-font-family: 'DM Sans', sans-serif;
+}
+
+/* Typography */
+h1, h2, h3, .navbar-brand {
+  font-family: 'Playfair Display', Georgia, serif;
+}
+
+.section-heading {
+  color: var(--brand-dark);
+  font-weight: 700;
+}
+
+.accent-bar {
+  width: 60px;
+  height: 4px;
+  background-color: var(--brand-accent);
+  border-radius: 2px;
+}
+
+.bg-sand {
+  background-color: var(--brand-sand);
+}
+
+/* Navigation Bar */
+.custom-navbar {
+  background-color: var(--brand);
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.12);
+}
+
+.custom-navbar .nav-link {
+  color: rgba(255, 255, 255, 0.85);
+  font-weight: 500;
+  border-bottom: 2px solid transparent;
+}
+
+.custom-navbar .nav-link.active,
+.custom-navbar .nav-link:hover {
+  color: var(--brand-accent);
+  border-bottom-color: var(--brand-accent);
+}
+
+/* Custom Branded Button */
+.btn-brand-accent {
+  background-color: var(--brand-accent);
+  border-color: var(--brand-accent);
+  color: #1A2428;
+  font-weight: 700;
+}
+
+.btn-brand-accent:hover,
+.btn-brand-accent:focus {
+  background-color: #e0a332;
+  border-color: #e0a332;
+  color: #1A2428;
+}
+
+/* Hero Carousel */
+.hero-slide {
+  height: 520px;
+  background-size: cover;
+  background-position: center;
+  color: #ffffff;
+}
+
+.slide-1 {
+  background-image: linear-gradient(135deg, #0E7490 0%, #0B3C49 100%);
+}
+
+.slide-2 {
+  background-image: linear-gradient(135deg, #0B3C49 0%, #155E75 100%);
+}
+
+.slide-3 {
+  background-image: linear-gradient(135deg, #115E59 0%, #0B3C49 100%);
+}
+
+.hero-title,
+.hero-subtitle {
+  text-shadow: 0 2px 8px rgba(0, 0, 0, 0.45);
+}
+
+/* Room Cards */
+.room-card {
+  border: 1px solid #e2e8f0;
+  border-radius: 12px;
+  overflow: hidden;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.room-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.12);
+}
+
+.featured-card {
+  border: 2px solid var(--brand);
+}
+
+.room-img {
+  height: 190px;
+  background-size: cover;
+  background-position: center;
+}
+
+.room-img-1 {
+  background-image: linear-gradient(135deg, #79B8C9 0%, #0E7490 100%);
+}
+
+.room-img-2 {
+  background-image: linear-gradient(135deg, #E2A93B 0%, #0E7490 100%);
+}
+
+.room-img-3 {
+  background-image: linear-gradient(135deg, #B8D4DF 0%, #0B3C49 100%);
+}
+
+.badge-popular {
+  background-color: var(--brand-accent);
+  color: #1A2428;
+}
+
+/* Footer */
+.custom-footer {
+  background-color: var(--brand-dark);
+  color: #ffffff;
+}
+
+.footer-link {
+  color: rgba(255, 255, 255, 0.85);
+  text-decoration: underline;
+}
+
+.footer-link:hover {
+  color: var(--brand-accent);
+}
