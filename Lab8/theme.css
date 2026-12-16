@@ -1,45 +1,32 @@
-/* Theme Variables */
+/* Theme Variables & Typography */
 :root {
-  --brand: #0E7490;
-  --bs-primary: #0E7490;
-  --bs-primary-rgb: 14, 116, 144;
-  --brand-dark: #0B3C49;
-  --brand-sand: #FDF6E7;
-  --brand-accent: #F2B544;
-  --bs-body-color: #22333B;
-  --bs-body-font-family: 'DM Sans', sans-serif;
+  --bs-primary: #5B21B6;
+  --bs-primary-rgb: 91, 33, 182;
+  --brand-accent: #FBBF24;
+  --brand-dark: #1E1B4B;
+  --bs-body-font-family: 'Inter', sans-serif;
 }
 
-/* Typography */
-h1, h2, h3, .navbar-brand {
-  font-family: 'Playfair Display', Georgia, serif;
+h1, h2, h3, h5, .navbar-brand {
+  font-family: 'Poppins', sans-serif;
 }
 
-.section-heading {
-  color: var(--brand-dark);
-  font-weight: 700;
+p {
+  line-height: 1.6;
 }
 
-.accent-bar {
-  width: 60px;
-  height: 4px;
-  background-color: var(--brand-accent);
-  border-radius: 2px;
-}
-
-.bg-sand {
-  background-color: var(--brand-sand);
-}
-
-/* Navigation Bar */
+/* Navigation Bar Styling */
 .custom-navbar {
-  background-color: var(--brand);
-  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.12);
+  background-color: var(--bs-primary);
+}
+
+.navbar-brand {
+  font-size: 1.4rem;
+  text-align: center;
 }
 
 .custom-navbar .nav-link {
   color: rgba(255, 255, 255, 0.85);
-  font-weight: 500;
   border-bottom: 2px solid transparent;
 }
 
@@ -49,97 +36,70 @@ h1, h2, h3, .navbar-brand {
   border-bottom-color: var(--brand-accent);
 }
 
-/* Custom Branded Button */
-.btn-brand-accent {
-  background-color: var(--brand-accent);
-  border-color: var(--brand-accent);
-  color: #1A2428;
-  font-weight: 700;
-}
-
-.btn-brand-accent:hover,
-.btn-brand-accent:focus {
-  background-color: #e0a332;
-  border-color: #e0a332;
-  color: #1A2428;
-}
-
-/* Hero Carousel */
-.hero-slide {
-  height: 520px;
+/* Hero Cover Header */
+.hero-header {
+  background-image: linear-gradient(135deg, #311068 0%, #5B21B6 100%);
   background-size: cover;
   background-position: center;
   color: #ffffff;
 }
 
-.slide-1 {
-  background-image: linear-gradient(135deg, #0E7490 0%, #0B3C49 100%);
+/* Accent Buttons & Decorative Elements */
+.btn-accent {
+  background-color: var(--brand-accent);
+  border-color: var(--brand-accent);
+  color: #1E1B4B;
 }
 
-.slide-2 {
-  background-image: linear-gradient(135deg, #0B3C49 0%, #155E75 100%);
+.btn-accent:hover,
+.btn-accent:focus {
+  background-color: #f59e0b;
+  border-color: #f59e0b;
+  color: #1E1B4B;
 }
 
-.slide-3 {
-  background-image: linear-gradient(135deg, #115E59 0%, #0B3C49 100%);
+.title-underline {
+  width: 140px;
+  height: 4px;
+  background-color: var(--brand-accent);
+  border-radius: 2px;
 }
 
-.hero-title,
-.hero-subtitle {
-  text-shadow: 0 2px 8px rgba(0, 0, 0, 0.45);
-}
-
-/* Room Cards */
-.room-card {
-  border: 1px solid #e2e8f0;
+/* Product Cards & Hover Effect */
+.card {
   border-radius: 12px;
   overflow: hidden;
+  border: 1px solid #e5e7eb;
   transition: transform 0.2s ease, box-shadow 0.2s ease;
 }
 
-.room-card:hover {
+.card:hover {
   transform: translateY(-4px);
-  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.12);
+  box-shadow: 0 8px 18px rgba(0, 0, 0, 0.15);
 }
 
-.featured-card {
-  border: 2px solid var(--brand);
-}
-
-.room-img {
-  height: 190px;
+.product-img {
+  height: 170px;
   background-size: cover;
   background-position: center;
 }
 
-.room-img-1 {
-  background-image: linear-gradient(135deg, #79B8C9 0%, #0E7490 100%);
+.product-1 {
+  background-image: linear-gradient(135deg, #A78BFA 0%, #6D28D9 100%);
 }
 
-.room-img-2 {
-  background-image: linear-gradient(135deg, #E2A93B 0%, #0E7490 100%);
+.product-2 {
+  background-image: linear-gradient(135deg, #FBBF24 0%, #7C3AED 100%);
 }
 
-.room-img-3 {
-  background-image: linear-gradient(135deg, #B8D4DF 0%, #0B3C49 100%);
+.product-3 {
+  background-image: linear-gradient(135deg, #93C5FD 0%, #1E1B4B 100%);
 }
 
-.badge-popular {
-  background-color: var(--brand-accent);
-  color: #1A2428;
-}
-
-/* Footer */
-.custom-footer {
+/* Footer Styling */
+footer {
   background-color: var(--brand-dark);
   color: #ffffff;
-}
-
-.footer-link {
-  color: rgba(255, 255, 255, 0.85);
-  text-decoration: underline;
-}
-
-.footer-link:hover {
-  color: var(--brand-accent);
+  text-align: center;
+  padding: 20px;
 }
